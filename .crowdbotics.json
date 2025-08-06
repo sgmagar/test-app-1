@@ -1,0 +1,14 @@
+{
+  "scaffold": {
+    "type": "react-native",
+    "version": "2.7.4",
+    "cookiecutter_context": {
+      "project_name": "test app",
+      "project_slug": "test_app_1",
+      "project_dash_slug": "test-app-1",
+      "project_description": "This react_native application was built with Crowdbotics www.crowdbotics.com",
+      "owner_email": "admin@admin.com",
+      "ssh_key_fingerprint": "SHA256:cDvlsWIUsUNYK95mQ9V7Il/CYNrYamo490t9QwYcaWY"
+    }
+  }
+}
